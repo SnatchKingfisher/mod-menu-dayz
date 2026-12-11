@@ -1,0 +1,7 @@
+# 5hwy-546f3a
+*.out
+tmp/
+target/
+bin/
+*.log
+# y65b-cbb6
